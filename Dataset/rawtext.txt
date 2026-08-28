@@ -1,0 +1,4 @@
+Hello! My name is John.
+I am learning Natural Language Processing.
+Python is a programming language.
+I love learning new things.
